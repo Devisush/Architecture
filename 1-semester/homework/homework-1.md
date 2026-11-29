@@ -14,24 +14,10 @@
 ### Ответ: (A & B) -> (X | Y)
 
 ## №3
-Как я вам сделаю таблицу в md??
 
-## №4
-(!A | B) | !(B | A)
+![Exercise 3](./Img/ex3_var2.png)
 
-!(B | A) = !B & !A
-
-B | !A | (!A & !B) = B | !A
-
-### Ответ: B | !A
-
-## №5
-
-((!X & !Y) -> (Y & !X)) | (X -> Y)
-
-(!(!X & !Y) | (Y & !X)) | !X | Y
-
-### Ответ: ((X | Y) | (Y & !X)) | !X | Y
+[Файл с решением](./Excel/ex3_var2.xlsx)
 
 # Вариант 25
 ## №2
@@ -46,5 +32,6 @@ D = треугольник равносторонний
 !A & !B -> !C & !D
 
 ## №3
-<img width="595" height="223" alt="image" src="https://github.com/user-attachments/assets/b6b5bdde-58a7-4e01-bd5d-5de2c7cac0a1" />
+![Exercise 3](./Img/ex3_var25.png)
 
+[Файл с решением](./Excel/ex3_var25.xlsx)
